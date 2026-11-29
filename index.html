@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rudolf Sarkany – Software-Entwickler für KI-Integration und Automatisierung</title>
-<meta name="description" content="Rudolf Sarkany, Software-Entwickler im Raum München. Ich baue Werkzeuge für Pflege und Sozialberatung: Dienstplan-Prüfer, Telefonassistent, Unterlagen-Assistent. Node.js, Python, KI-Integration.">
+<meta name="description" content="Rudolf Sarkany, Software-Entwickler im Raum München. Ich baue Agenten für die EU-KI-Verordnung und Werkzeuge für Pflege und Sozialberatung. Node.js, Python, KI-Integration.">
 <meta property="og:title" content="Rudolf Sarkany – Software-Entwickler">
 <meta property="og:description" content="Werkzeuge für Pflege und Sozialberatung: Dienstplan-Prüfer, Telefonassistent, Unterlagen-Assistent.">
 <meta property="og:type" content="website">
@@ -130,10 +130,26 @@
   <section id="projekte">
     <div class="wrap">
       <h2>Projekte</h2>
-      <p class="intro">Drei öffentliche Projekte mit einsehbarem Quelltext. Alle laufen direkt im Browser und lassen sich ohne Anmeldung ausprobieren.</p>
+      <p class="intro">Vier öffentliche Projekte mit einsehbarem Quelltext: ein Agenten-System mit KI-Anbindung und drei Anwendungen, die direkt im Browser laufen.</p>
 
       <article class="project">
-        <a class="shot" href="https://bullpowerhubgit.github.io/dienstplan-waechter/"><img src="assets/dienstplan.webp" width="960" height="600" alt="Dienstplan-Wächter: Monatsraster mit Warnung zu unbesetzten Pflichtdiensten"></a>
+        <a class="shot" href="https://github.com/bullpowerhubgit/ai-act-agents"><img src="assets/ai-act-agents.webp" width="960" height="600" alt="AI Act Agents: Befehlszeile mit Intake, Klassifizierung, Report und 39 bestandenen Tests"></a>
+        <div>
+          <h3>AI Act Agents</h3>
+          <p class="kind">Agenten für die EU-KI-Verordnung</p>
+          <p>Erfasst die KI-Systeme eines Unternehmens, stuft sie nach Risiko ein und schreibt den Compliance-Report. Eindeutige Fälle entscheidet ein Regelwerk, den Rest Claude. Fällt die API aus, bleibt ein Fall offen, statt geraten zu werden.</p>
+          <ul>
+            <li>Warteschlange, Zeitplan und Wiederanlauf nach Absturz</li>
+            <li>RSS-Broker mit Stichwort-Filter und LLM-Budget</li>
+            <li>39 Tests ohne Netz und ohne API-Schlüssel</li>
+          </ul>
+          <ul class="tags"><li>Node.js</li><li>Claude API</li><li>SQLite</li><li>node:test</li></ul>
+          <p class="links"><a href="https://github.com/bullpowerhubgit/ai-act-agents">Quelltext</a></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://bullpowerhubgit.github.io/dienstplan-waechter/"><img src="assets/dienstplan.webp" width="960" height="600" loading="lazy" alt="Dienstplan-Wächter: Monatsraster mit Warnung zu unbesetzten Pflichtdiensten"></a>
         <div>
           <h3>Dienstplan-Wächter</h3>
           <p class="kind">Dienstplan-Prüfer für die Pflege</p>
