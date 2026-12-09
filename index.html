@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rudolf Sarkany – Software-Entwickler für KI-Integration und Automatisierung</title>
-<meta name="description" content="Rudolf Sarkany, Software-Entwickler im Raum München. Ich baue Agenten für die EU-KI-Verordnung und Werkzeuge für Pflege und Sozialberatung. Node.js, Python, KI-Integration.">
+<meta name="description" content="Rudolf Sarkany, Software Developer: Python, KI-Automatisierung, APIs und Integrationen, Security- und Ops-Tooling. Finning bei München, 100 % remote.">
 <meta property="og:title" content="Rudolf Sarkany – Software-Entwickler">
-<meta property="og:description" content="Werkzeuge für Pflege und Sozialberatung: Dienstplan-Prüfer, Telefonassistent, Unterlagen-Assistent.">
+<meta property="og:description" content="Software Developer: Python, KI-Automatisierung, APIs und Integrationen. Referenzprojekt secops-automation mit 57 Tests und Quality Gate.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bullpowerhubgit.github.io/">
 <meta property="og:image" content="https://bullpowerhubgit.github.io/assets/dienstplan.webp">
@@ -113,26 +113,43 @@
 
 <main>
   <div class="wrap hero">
-    <p class="eyebrow">Software-Entwickler · Raum München</p>
-    <h1>Software, die Büroarbeit in der Pflege abnimmt.</h1>
-    <p class="lead">Ich entwickle Werkzeuge für Pflegedienste und Sozialberatung: Dienstpläne prüfen, Anrufe annehmen, Unterlagen abgleichen. Schwerpunkt sind KI-Integration und Automatisierung, bei denen am Ende ein Mensch entscheidet.</p>
+    <p class="eyebrow">Software Developer · Finning bei München · 100 % remote</p>
+    <h1>Python, KI-Automatisierung und Integrationen, getestet und nachvollziehbar.</h1>
+    <p class="lead">Ich entwickle Werkzeuge in Python und JavaScript: Sicherheitsprüfungen für Rechner, Schnittstellen und Webhooks, automatisierte Abläufe mit Sprachmodellen. Jedes Ergebnis ist durch Tests abgesichert, und am Ende entscheidet ein Mensch.</p>
     <div class="actions">
       <a class="btn primary" href="#projekte">Projekte ansehen</a>
       <a class="btn" href="https://github.com/bullpowerhubgit">Code auf GitHub</a>
     </div>
     <ul class="facts">
-      <li><b>Sprachen:</b> Deutsch, Serbisch, Ungarisch, Kroatisch</li>
-      <li><b>Arbeitsort:</b> remote oder Raum München</li>
+      <li><b>Sprachen:</b> Deutsch (C1), Ungarisch, Serbisch, Kroatisch, Englisch (A2)</li>
+      <li><b>Arbeitsort:</b> 100 % remote, Wohnort Finning bei München</li>
     </ul>
   </div>
 
   <section id="projekte">
     <div class="wrap">
       <h2>Projekte</h2>
-      <p class="intro">Vier Projekte: ein Agenten-System mit KI-Anbindung (privat — Code auf Anfrage) und drei Anwendungen mit einsehbarem Quelltext, die direkt im Browser laufen.</p>
+      <p class="intro">Fünf Projekte: mein Referenzprojekt secops-automation, ein Agenten-System mit KI-Anbindung und drei Anwendungen, die direkt im Browser laufen.</p>
 
       <article class="project">
-        <span class="shot"><img src="assets/ai-act-agents.webp" width="960" height="600" alt="AI Act Agents: Befehlszeile mit Intake, Klassifizierung, Report und 39 bestandenen Tests"></span>
+        <a class="shot" href="https://github.com/bullpowerhubgit/secops-automation"><img src="assets/secops-automation.webp" width="960" height="600" alt="secops-automation: Befehlszeile mit 57 bestandenen Tests und erfolgreichem Quality Gate"></a>
+        <div>
+          <h3>secops-automation</h3>
+          <p class="kind">Referenzprojekt: Sicherheitsprüfung für macOS, Linux und Windows</p>
+          <p>Prüft Rechner nur lesend auf grundlegende Sicherheitseinstellungen wie Festplattenverschlüsselung, Firewall, Patch-Stand und Backup und liefert das Ergebnis als JSON-Bericht. Entfernte Linux-Rechner werden per SSH geprüft.</p>
+          <ul>
+            <li>Ein gemeinsamer Prüfvertrag für drei Betriebssysteme</li>
+            <li>Fehlende Rechte ergeben „unknown“ statt eines falschen Fehlers</li>
+            <li>Schreibende Änderungen nur nach Dry-Run und Einmal-Token</li>
+            <li>57 automatische Tests und Quality Gate vor jedem Commit</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Linux</li><li>SSH</li><li>JSON</li><li>Bash</li><li>Quality Gate</li></ul>
+          <p class="links"><a href="https://github.com/bullpowerhubgit/secops-automation">Quelltext auf GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <span class="shot"><img src="assets/ai-act-agents.webp" width="960" height="600" loading="lazy" alt="AI Act Agents: Befehlszeile mit Intake, Klassifizierung, Report und 39 bestandenen Tests"></span>
         <div>
           <h3>AI Act Agents</h3>
           <p class="kind">Agenten für die EU-KI-Verordnung</p>
@@ -143,7 +160,7 @@
             <li>39 Tests ohne Netz und ohne API-Schlüssel</li>
           </ul>
           <ul class="tags"><li>Node.js</li><li>Claude API</li><li>SQLite</li><li>node:test</li></ul>
-          <p class="links">Code privat — Demo auf Anfrage</p>
+          <p class="links">Quelltext nicht öffentlich</p>
         </div>
       </article>
 
